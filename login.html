@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Medicine Home</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-image: url('/home/root123/SDP 2024-2025/E MEDICINE WEB APPLICATION/Background.jpeg');
+            background-size: cover;
+            background-attachment: fixed;
+            color: #333;
+        }
+
+        header {
+            background-color: #0066cc;
+            padding: 10px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: white;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        nav ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+        }
+
+        nav ul li {
+            margin-left: 20px;
+            position: relative;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            padding: 5px 10px;
+            display: block;
+        }
+
+        nav ul li:hover > ul {
+            display: block;
+        }
+
+        nav ul ul {
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            background-color: #0066cc;
+            padding: 10px;
+            list-style: none;
+            min-width: 160px;
+            z-index: 1000;
+        }
+
+        nav ul ul li {
+            margin: 0;
+        }
+
+        .banner {
+            text-align: center;
+            padding: 60px 20px;
+            background-color: rgba(255, 255, 255, 0.9);
+            margin: 20px;
+            border-radius: 10px;
+        }
+
+        .banner h1 {
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+
+        .banner p {
+            font-size: 18px;
+            margin-bottom: 20px;
+        }
+
+        .banner input {
+            padding: 10px;
+            width: 80%;
+            max-width: 500px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+
+        .featured-products {
+            padding: 40px 20px;
+            background-color: rgba(255, 255, 255, 0.9);
+            margin: 20px;
+            border-radius: 10px;
+        }
+
+        .featured-products h2 {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .product-item {
+            text-align: center;
+            padding: 20px;
+            background-color: #f9f9f9;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            transition: transform 0.3s;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .product-item:hover {
+            transform: scale(1.05);
+        }
+
+        .product-item img {
+            max-width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-bottom: 1px solid #ddd;
+            margin-bottom: 15px;
+        }
+
+        .product-item h3 {
+            margin: 10px 0;
+            font-size: 18px;
+        }
+
+        .product-item p {
+            font-size: 16px;
+            color: #888;
+            margin-bottom: 15px;
+        }
+
+        .product-item button {
+            padding: 10px 20px;
+            background-color: #28a745;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        .product-item button:hover {
+            background-color: #218838;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #0066cc;
+            color: white;
+            margin-top: 40px;
+        }
+
+        .social-icons a {
+            margin: 0 10px;
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+            display: inline-block;
+            transition: color 0.3s;
+        }
+
+        .social-icons a:hover {
+            color: #ccc;
+        }
+
+        .social-icons a.facebook::before {
+            content: url('/path/to/facebook-icon.png'); /* Update with your icon path */
+            margin-right: 8px;
+        }
+
+        .social-icons a.twitter::before {
+            content: url('/path/to/twitter-icon.png'); /* Update with your icon path */
+            margin-right: 8px;
+        }
+
+        .social-icons a.instagram::before {
+            content: url('/path/to/instagram-icon.png'); /* Update with your icon path */
+            margin-right: 8px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="logo">E-Medicine</div>
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Products</a>
+                    <ul>
+                        <li><a href="#">Medications</a></li>
+                        <li><a href="#">Supplements</a></li>
+                        <li><a href="#">Personal Care</a></li>
+                        <li><a href="#">Medical Equipment</a></li>
+                    </ul>
+                </li>
+                <li><a href="#">Categories</a>
+                    <ul>
+                        <li><a href="#">Pain Relief</a></li>
+                        <li><a href="#">Skin Care</a></li>
+                        <li><a href="#">Vitamins</a></li>
+                        <li><a href="#">Fitness</a></li>
+                    </ul>
+                </li>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Contact Us</a></li>
+                <li><a href="loginn.html">Login/Register</a>
+                    <ul>
+                        <li><a href="/home/root123/SDP 2024-2025/E MEDICINE WEB APPLICATION/loginn.html">Login</a></li>
+                        <li><a href="/home/root123/SDP 2024-2025/E MEDICINE WEB APPLICATION/registration.html">Register</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="banner">
+        <div class="banner-content">
+            <h1>Welcome to E-Medicine</h1>
+            <p>Your trusted source for medical supplies</p>
+            <input type="text" placeholder="Search for medications...">
+        </div>
+    </section>
+
+    <section class="featured-products">
+        <h2>Featured Products</h2>
+        <div class="product-grid">
+            <div class="product-item">
+                <img src="/home/root123/SDP 2024-2025/E MEDICINE WEB APPLICATION/D'COLD Total.JPG" alt="Product 1">
+                <h3>D'COLD Total </h3>
+                <p>&#8377;85</p>
+                <button>Add to Cart</button>
+            </div>
+            <div class="product-item">
+                <img src="/home/root123/SDP 2024-2025/E MEDICINE WEB APPLICATION/Paracetamol.jpeg" alt="Product 2">
+                <h3>Paracetamol</h3>
+                <p>&#8377;70</p>
+                <button>Add to Cart</button>
+            </div>
+            <div class="product-item">
+                <img src="/home/root123/SDP 2024-2025/E MEDICINE WEB APPLICATION/Combiflam.jpg" alt="Product 3">
+                <h3>Combiflam</h3>
+                <p>&#8377;110</p>
+                <button>Add to Cart</button>
+            </div>
+            <div class="product-item">
+                <img src="/home/root123/SDP 2024-2025/E MEDICINE WEB APPLICATION/Equate Stomach Relief.jpg" alt="Product 4">
+                <h3>Equate Stomach Relief</h3>
+                <p>&#8377;360</p>
+                <button>Add to Cart</button>
+            </div>
+            <div class="product-item">
+                <img src="/home/root123/SDP 2024-2025/E MEDICINE WEB APPLICATION/Brufen 400.jpg" alt="Product 5">
+                <h3>Brufen 400</h3>
+                <p>&#8377;65</p>
+                <button>Add to Cart</button>
+            </div>
+            <div class="product-item">
+                <img src="/home/root123/SDP 2024-2025/E MEDICINE WEB APPLICATION/Cofsils.jpeg" alt="Product 6">
+                <h3>Cofsils</h3>
+                <p>&#8377;40</p>
+                <button>Add to Cart</button>
+            </div>
+            <div class="product-item">
+                <img src="/home/root123/SDP 2024-2025/E MEDICINE WEB APPLICATION/Tummy Ache Relief.jpg" alt="Product 7">
+                <h3>Tummy Ache Relief</h3>
+                <p>&#8377;420</p>
+                <button>Add to Cart</button>
+            </div>
+            <div class="product-item">
+                <img src="/home/root123/SDP 2024-2025/E MEDICINE WEB APPLICATION/Gluconorm SR 500mg.jpg" alt="Product 8">
+                <h3>Gluconorm SR 500mg</h3>
+                <p>&#8377;256</p>
+                <button>Add to Cart</button>
+            </div>
+            <div class="product-item">
+                <img src="/home/root123/SDP 2024-2025/E MEDICINE WEB APPLICATION/Boiron Cyclease Cramps Tablets.jpg" alt="Product 9">
+                <h3>Boiron Cyclease Cramps Tablets</h3>
+                <p>&#8377;400</p>
+                <button>Add to Cart</button>
+            </div>
+            <div class="product-item">
+                <img src="/home/root123/SDP 2024-2025/E MEDICINE WEB APPLICATION/E-Tonsil Tablet.jpg" alt="Product 10">
+                <h3>E-Tonsil Tablet</h3>
+                <p>&#8377;54</p>
+                <button>Add to Cart</button>
+            </div>
+            <div class="product-item">
+                <img src="/home/root123/SDP 2024-2025/E MEDICINE WEB APPLICATION/Portable Cramp Relief Heating Pads .jpg" alt="Product 11">
+                <h3>Portable Cramp Relief Heating Pads </h3>
+                <p>&#8377;547</p>
+                <button>Add to Cart</button>
+            </div>
+            <div class="product-item">
+                <img src="/home/root123/SDP 2024-2025/E MEDICINE WEB APPLICATION/Johnson baby care kit.jpg" alt="Product 12">
+                <h3>Johnson baby care kit</h3>
+                <p>&#8377;925</p>
+                <button>Add to Cart</button>
+            </div>
+            <div class="product-item">
+                <img src="/home/root123/SDP 2024-2025/E MEDICINE WEB APPLICATION/Baby Organo Cold Roll on.jpg" alt="Product 13">
+                <h3>Baby Organo Cold Roll on</h3>
+                <p>&#8377;98</p>
+                <button>Add to Cart</button>
+            </div>
+            <div class="product-item">
+                <img src="/home/root123/SDP 2024-2025/E MEDICINE WEB APPLICATION/Clozcare-25.jpg" alt="Product 14">
+                <h3>Clozcare-25</h3>
+                <p>&#8377;40</p>
+                <button>Add to Cart</button>
+            </div>
+            <div class="product-item">
+                <img src="/home/root123/SDP 2024-2025/E MEDICINE WEB APPLICATION/Empagliflozin Tablets.jpeg" alt="Product 15">
+                <h3>Empagliflozin Tablets</h3>
+                <p>&#8377;189</p>
+                <button>Add to Cart</button>
+            </div>
+            <div class="product-item">
+                <img src="/home/root123/SDP 2024-2025/E MEDICINE WEB APPLICATION/Dual Action Acetaminophen 250 mg.jpg" alt="Product 16">
+                <h3>Dual Action Acetaminophen 250 mg</h3>
+                <p>&#8377;98</p>
+                <button>Add to Cart</button>
+            </div>
+            <div class="product-item">
+                <img src="/home/root123/SDP 2024-2025/E MEDICINE WEB APPLICATION/Rantac-D Plus.jpg" alt="Product 17">
+                <h3>Rantac-D Plus</h3>
+                <p>&#8377;253</p>
+                <button>Add to Cart</button>
+            </div>
+            <div class="product-item">
+                <img src="/home/root123/SDP 2024-2025/E MEDICINE WEB APPLICATION/Dynapar.jpg" alt="Product 18">
+                <h3>Dynapar</h3>
+                <p>&#8377;25</p>
+                <button>Add to Cart</button>
+            </div>
+        </div>
+    </section>
+
+    <footer> 
+        <p>&copy; 2024 E-Medicine. All rights reserved.</p>
+        <div class="social-icons">
+            <a href="https://facebook.com" target="_blank" class="facebook">Facebook</a>
+            <a href="https://twitter.com" target="_blank" class="twitter">Twitter</a>
+            <a href="https://instagram.com" target="_blank" class="instagram">Instagram</a>
+        </div>
+    </footer>
+</body>
+
+</html>
